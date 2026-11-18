@@ -1,0 +1,64 @@
+Rappel : 
+
+div,p{
+    color:red;
+}
+
+div p{
+    color:red;
+}
+
+
+
+div > p{
+    color:red;
+}
+
+div + p{
+    color:red;
+}
+
+div ~ p{
+    color:red;
+}
+
+//telda
+
+a[href^="http://"]{
+    color: orange;
+}
+
+input[type="password"]{
+    color: red;
+}
+
+
+div
+    p1
+    p2
+    section
+        p3
+    p4
+p5
+p6
+p7
+
+
+
+les ombres les bordures : shorthand !!!!!!!!! + marging pading exercice positions
+flex
+
+div
+
+div{
+    box-shadow : 
+}
+
+positions : 
+
+static : par defaut
+absolute ? 
+
+absolute relative fixed  sticky
+
+les elements : bloc inline

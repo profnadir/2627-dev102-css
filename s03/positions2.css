@@ -1,0 +1,22 @@
+.demo1{
+    width: 600px;
+    height: 600px;
+    background-color: red;
+    position: relative;
+}
+
+.demo2{
+    width: 400px;
+    height: 400px;
+    background-color: green;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    
+}
+
+.demo3{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+}

@@ -1,0 +1,28 @@
+.demo{
+    background-color: red;
+    width: 600px;
+    height: 300px;
+    /* box-shadow: 50px 50px 200px black; */
+    font-size: 50px;
+    text-shadow: 2px 2px 2px green;
+    /* border: 10px solid black; */ /* shorthand ? اختصار */
+    
+    border-top: 10px solid black;
+    border-right: 20px dashed blue;
+    border-left: 10px dotted green;
+    border-bottom: 20px double yellow;
+    
+}
+
+.demo1{
+    /* width: 500px;
+    height: 300px; */
+    border: 5px solid black;
+    font-size: 50px;
+    padding-left: 50px;
+    padding-top: 100px;
+    margin-bottom: 50px;
+}
+
+/* ajouter l'espacement(marge) interne : padding */
+/* ajouter l'espacement(marge) externe : marging */
