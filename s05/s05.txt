@@ -1,0 +1,34 @@
+transition : property duration timing-function delay;
+
+transition : width 4s linear 1s;
+
+transition-property:width;
+transition-duration:4s;
+transition-timing-function: linear;
+transition-delay:1s;
+
+---------------------------
+
+CSS 2D Transform Functions
+Function	Description
+matrix()	Defines a 2D transformation, using a matrix of six values
+translate()	Defines a 2D translation, moving the element along the X- and the Y-axis
+translateX()	Defines a 2D translation, moving the element along the X-axis
+translateY()	Defines a 2D translation, moving the element along the Y-axis
+scale()	Defines a 2D scale transformation, scaling the elements width and height
+scaleX()	Defines a 2D scale transformation, scaling the element's width
+scaleY()	Defines a 2D scale transformation, scaling the element's height
+rotate()	Defines a 2D rotation, the angle is specified in the parameter
+skew()	Defines a 2D skew transformation along the X- and the Y-axis
+skewX()	Defines a 2D skew transformation along the X-axis
+skewY()	Defines a 2D skew transformation along the Y-axis
+
+matrix(scaleX(), skewY(), skewX(), scaleY(), translateX(), translateY())
+
+Core 3D Transform Functions
+
+Function	Description
+rotateX()	Rotates an element around its horizontal axis (x-axis)
+rotateY()	Rotates an element around its vertical axis (y-axis)
+rotateZ()	Rotates an element around the depth axis (z-axis)
+translateZ()	Moves an element closer or further

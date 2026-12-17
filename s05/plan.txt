@@ -1,0 +1,117 @@
+CSS Transitions
+
+transition: property duration timing-function delay;
+
+transition-property : none all width
+transition-duration: 5s;
+transition-timing-function: linear|ease|ease-in|ease-out|ease-in-out
+delay: time
+transition: width 2s, height 2s;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+CSS 2D Transform Functions
+Function	Description
+matrix()	Defines a 2D transformation, using a matrix of six values
+translate()	Defines a 2D translation, moving the element along the X- and the Y-axis
+translateX()	Defines a 2D translation, moving the element along the X-axis
+translateY()	Defines a 2D translation, moving the element along the Y-axis
+scale()	Defines a 2D scale transformation, scaling the elements width and height
+scaleX()	Defines a 2D scale transformation, scaling the element's width
+scaleY()	Defines a 2D scale transformation, scaling the element's height
+rotate()	Defines a 2D rotation, the angle is specified in the parameter
+skew()	Defines a 2D skew transformation along the X- and the Y-axis
+skewX()	Defines a 2D skew transformation along the X-axis
+skewY()	Defines a 2D skew transformation along the Y-axis
+
+matrix(scaleX(), skewY(), skewX(), scaleY(), translateX(), translateY())
+
+Core 3D Transform Functions
+
+Function	Description
+rotateX()	Rotates an element around its horizontal axis (x-axis)
+rotateY()	Rotates an element around its vertical axis (y-axis)
+rotateZ()	Rotates an element around the depth axis (z-axis)
+translateZ()	Moves an element closer or further
+scaleZ()	Scales the element's depth along the z-axis
+
+/* The animation code */
+@keyframes myAnimation {
+  from {background-color: red;}
+  to {background-color: yellow;}
+}
+
+/* The element to apply the animation to */
+div {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  animation-name: myAnimation;
+  animation-duration: 4s;
+}
+
+animation-duration: 4s;
+  animation-iteration-count: 3;
+  animation-delay: 2s;
+  animation-timing-function: linear;
+
+@keyframes myAnimation {
+  0%   {background-color: red;}
+  25%  {background-color: yellow;}
+  50%  {background-color: blue;}
+  100% {background-color: green;}
+}
+
+div {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  animation-name: myAnimation;
+  animation-duration: 4s;
+}
+
+@keyframes myAnimation {
+  0%   {background-color:red; left:0px; top:0px;}
+  25%  {background-color:yellow; left:200px; top:0px;}
+  50%  {background-color:blue; left:200px; top:200px;}
+  75%  {background-color:green; left:0px; top:200px;}
+  100% {background-color:red; left:0px; top:0px;}
+}
+
+div {
+  width: 100px;
+  height: 100px;
+  position: relative;
+  background-color: red;
+  animation-name: myAnimation;
+  animation-duration: 4s;
+}
+
+div {
+  animation-name: myAnimation;
+  animation-duration: 5s;
+  animation-timing-function: linear;
+  animation-delay: 2s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+animation: name duration timing-function delay iteration-count direction fill-mode play-state;

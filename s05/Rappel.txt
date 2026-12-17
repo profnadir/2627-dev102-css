@@ -1,0 +1,47 @@
+Rappel : 
+
+media queries 
+@media screen and (max-width:768px){
+
+}
+
+flex :
+
+display:flex;
+flex-direction: row column -reverse
+justify-content : ? flex-start flex-end center space-between space-around space-evenly
+align-items: center flex-start flex-end stretch baseline
+align-self: ..
+
+flex-wrap : wrap nowrap
+
+flex-shrink:1 2 3
+flex-grow: 1 2 3
+flex-basis: width
+
+flex:
+flex-flow:
+
+header footer main nav section article ... 
+
+elements semantiques
+responsive 
+les balise multimedia audio video 
+
+html 4 => html 5 ? 
+
+les transistions transformations animations ?
+
+les selecteurs : 
+
+name p{}
+id #id{}
+class .class{}
+*{}
+
+les selecteurs complexes : p,div{} p div{} p>div{} p+div{}..
+
+les selecteurs d'attribut : a[href=$".ma"]{}
+
+pseudo class -> changement d'etat 
+pseudo elements -> changement contenu
